@@ -1,12 +1,12 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/logs/train_image_centernet_ssl_vicreg_e200_20261109_010656.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/logs/train_image_centernet_ssl_vicreg_e200_20261109_010656.log
 ================================================================
  IMAGE centernet_ssl_vicreg_e200  |  train
 ================================================================
 Device       : cuda
 Profile      : OD-Small v1.1  seed=777  img_size=608
 Parameters   : 14,434,489
-SSL backbone : /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
-Pretrained   : /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth
+SSL backbone : ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
+Pretrained   : ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth
 Recipe       : controlled
 Train images : 4096
 Batches/epoch: 2048  (micro batch 2 x accum 4 = effective 8)
@@ -35,7 +35,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 01/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 01/30 | ████████████████████████ 2048/2048 100% | loss 17.605 | 22.3 it/s | left 00:00 | total left 44:22
 Epoch 01 done  loss=17.6049  time=91.8s  conf_obj=0.0780  conf_noobj=0.0368  cls_acc=2.9977
 Elapsed 0.03 h  |  ETA for remaining 29 epoch(s): 0.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 02/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.919 | 21.8 it/s | left 01:29 | total left 45:22
 IMAGE centernet_ssl_vicreg_e200 | epoch 02/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.909 | 22.1 it/s | left 01:23 | total left 44:40
@@ -60,7 +60,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 02/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 02/30 | ████████████████████████ 2048/2048 100% | loss 2.623 | 22.4 it/s | left 00:00 | total left 42:42
 Epoch 02 done  loss=2.6230  time=91.5s  conf_obj=0.1356  conf_noobj=0.0112  cls_acc=3.0609
 Elapsed 0.05 h  |  ETA for remaining 28 epoch(s): 0.71 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 03/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.432 | 21.8 it/s | left 01:29 | total left 43:40
 IMAGE centernet_ssl_vicreg_e200 | epoch 03/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.385 | 22.1 it/s | left 01:23 | total left 43:05
@@ -85,7 +85,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 03/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 03/30 | ████████████████████████ 2048/2048 100% | loss 2.339 | 22.4 it/s | left 00:00 | total left 41:14
 Epoch 03 done  loss=2.3390  time=91.7s  conf_obj=0.1589  conf_noobj=0.0076  cls_acc=3.1825
 Elapsed 0.08 h  |  ETA for remaining 27 epoch(s): 0.69 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 04/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.289 | 21.9 it/s | left 01:29 | total left 42:05
 IMAGE centernet_ssl_vicreg_e200 | epoch 04/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.255 | 22.1 it/s | left 01:23 | total left 41:36
@@ -110,7 +110,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 04/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 04/30 | ████████████████████████ 2048/2048 100% | loss 2.241 | 22.4 it/s | left 00:00 | total left 39:40
 Epoch 04 done  loss=2.2413  time=91.6s  conf_obj=0.1692  conf_noobj=0.0060  cls_acc=3.2026
 Elapsed 0.10 h  |  ETA for remaining 26 epoch(s): 0.66 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 05/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.235 | 21.7 it/s | left 01:29 | total left 40:50
 IMAGE centernet_ssl_vicreg_e200 | epoch 05/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.207 | 21.9 it/s | left 01:24 | total left 40:25
@@ -135,7 +135,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 05/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 05/30 | ████████████████████████ 2048/2048 100% | loss 2.190 | 22.3 it/s | left 00:00 | total left 38:11
 Epoch 05 done  loss=2.1902  time=91.7s  conf_obj=0.1733  conf_noobj=0.0051  cls_acc=3.5452
 Elapsed 0.13 h  |  ETA for remaining 25 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_vicreg_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.3 it/s | left 00:06
 IMAGE centernet_ssl_vicreg_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 75.8 it/s | left 00:04
@@ -185,7 +185,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190       7
 mean            0.0027  0.0113  0.0138  0.0373
 Inference speed incl. post-process: 161.8 img/s
 Eval curve   : epoch 5  ap50=0.0027
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 06/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.137 | 21.8 it/s | left 01:29 | total left 39:04
 IMAGE centernet_ssl_vicreg_e200 | epoch 06/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.173 | 22.1 it/s | left 01:23 | total left 38:31
@@ -210,7 +210,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 06/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 06/30 | ████████████████████████ 2048/2048 100% | loss 2.103 | 22.4 it/s | left 00:00 | total left 36:38
 Epoch 06 done  loss=2.1027  time=91.6s  conf_obj=0.1818  conf_noobj=0.0046  cls_acc=4.9573
 Elapsed 0.16 h  |  ETA for remaining 24 epoch(s): 0.63 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 07/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.975 | 21.9 it/s | left 01:29 | total left 37:23
 IMAGE centernet_ssl_vicreg_e200 | epoch 07/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.980 | 22.1 it/s | left 01:23 | total left 36:55
@@ -235,7 +235,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 07/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 07/30 | ████████████████████████ 2048/2048 100% | loss 1.871 | 22.4 it/s | left 00:00 | total left 35:07
 Epoch 07 done  loss=1.8708  time=91.7s  conf_obj=0.2096  conf_noobj=0.0043  cls_acc=9.0236
 Elapsed 0.18 h  |  ETA for remaining 23 epoch(s): 0.60 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 08/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.838 | 21.7 it/s | left 01:29 | total left 36:03
 IMAGE centernet_ssl_vicreg_e200 | epoch 08/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.815 | 22.1 it/s | left 01:23 | total left 35:27
@@ -260,7 +260,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 08/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 08/30 | ████████████████████████ 2048/2048 100% | loss 1.779 | 22.4 it/s | left 00:00 | total left 33:31
 Epoch 08 done  loss=1.7791  time=91.5s  conf_obj=0.2266  conf_noobj=0.0040  cls_acc=10.7306
 Elapsed 0.21 h  |  ETA for remaining 22 epoch(s): 0.57 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 09/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.750 | 21.8 it/s | left 01:29 | total left 34:19
 IMAGE centernet_ssl_vicreg_e200 | epoch 09/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.731 | 22.1 it/s | left 01:23 | total left 33:49
@@ -285,7 +285,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 09/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 09/30 | ████████████████████████ 2048/2048 100% | loss 1.687 | 22.4 it/s | left 00:00 | total left 32:01
 Epoch 09 done  loss=1.6874  time=91.5s  conf_obj=0.2432  conf_noobj=0.0038  cls_acc=12.3019
 Elapsed 0.23 h  |  ETA for remaining 21 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 10/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.626 | 21.8 it/s | left 01:29 | total left 32:44
 IMAGE centernet_ssl_vicreg_e200 | epoch 10/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.649 | 22.1 it/s | left 01:23 | total left 32:16
@@ -310,7 +310,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 10/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 10/30 | ████████████████████████ 2048/2048 100% | loss 1.591 | 22.4 it/s | left 00:00 | total left 30:30
 Epoch 10 done  loss=1.5909  time=91.6s  conf_obj=0.2588  conf_noobj=0.0036  cls_acc=15.1180
 Elapsed 0.26 h  |  ETA for remaining 20 epoch(s): 0.52 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_vicreg_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.8 it/s | left 00:05
 IMAGE centernet_ssl_vicreg_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -360,7 +360,7 @@ Z               0.0223  0.0339  0.1345  0.1211     190     171
 mean            0.0792  0.0965  0.0889  0.2047
 Inference speed incl. post-process: 167.3 img/s
 Eval curve   : epoch 10  ap50=0.0792
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 11/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.518 | 21.7 it/s | left 01:29 | total left 31:22
 IMAGE centernet_ssl_vicreg_e200 | epoch 11/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.534 | 22.0 it/s | left 01:23 | total left 30:51
@@ -385,7 +385,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 11/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 11/30 | ████████████████████████ 2048/2048 100% | loss 1.517 | 22.4 it/s | left 00:00 | total left 28:59
 Epoch 11 done  loss=1.5168  time=91.6s  conf_obj=0.2729  conf_noobj=0.0034  cls_acc=18.5782
 Elapsed 0.29 h  |  ETA for remaining 19 epoch(s): 0.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 12/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.506 | 21.6 it/s | left 01:30 | total left 29:56
 IMAGE centernet_ssl_vicreg_e200 | epoch 12/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.489 | 22.0 it/s | left 01:23 | total left 29:19
@@ -410,7 +410,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 12/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 12/30 | ████████████████████████ 2048/2048 100% | loss 1.467 | 22.3 it/s | left 00:00 | total left 27:32
 Epoch 12 done  loss=1.4671  time=91.8s  conf_obj=0.2857  conf_noobj=0.0032  cls_acc=21.4487
 Elapsed 0.32 h  |  ETA for remaining 18 epoch(s): 0.47 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 13/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.415 | 21.9 it/s | left 01:29 | total left 27:59
 IMAGE centernet_ssl_vicreg_e200 | epoch 13/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.396 | 22.2 it/s | left 01:23 | total left 27:33
@@ -435,7 +435,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 13/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 13/30 | ████████████████████████ 2048/2048 100% | loss 1.401 | 22.4 it/s | left 00:00 | total left 25:55
 Epoch 13 done  loss=1.4014  time=91.5s  conf_obj=0.3017  conf_noobj=0.0031  cls_acc=25.0160
 Elapsed 0.34 h  |  ETA for remaining 17 epoch(s): 0.45 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 14/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.382 | 21.8 it/s | left 01:29 | total left 26:31
 IMAGE centernet_ssl_vicreg_e200 | epoch 14/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.373 | 22.1 it/s | left 01:23 | total left 26:06
@@ -460,7 +460,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 14/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 14/30 | ████████████████████████ 2048/2048 100% | loss 1.354 | 22.3 it/s | left 00:00 | total left 24:26
 Epoch 14 done  loss=1.3544  time=91.7s  conf_obj=0.3155  conf_noobj=0.0030  cls_acc=28.3816
 Elapsed 0.37 h  |  ETA for remaining 16 epoch(s): 0.42 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 15/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.262 | 21.8 it/s | left 01:29 | total left 24:55
 IMAGE centernet_ssl_vicreg_e200 | epoch 15/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.295 | 22.1 it/s | left 01:23 | total left 24:30
@@ -485,7 +485,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 15/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 15/30 | ████████████████████████ 2048/2048 100% | loss 1.293 | 22.4 it/s | left 00:00 | total left 22:52
 Epoch 15 done  loss=1.2931  time=91.5s  conf_obj=0.3339  conf_noobj=0.0031  cls_acc=32.6353
 Elapsed 0.39 h  |  ETA for remaining 15 epoch(s): 0.39 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_vicreg_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.4 it/s | left 00:05
 IMAGE centernet_ssl_vicreg_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.9 it/s | left 00:03
@@ -535,7 +535,7 @@ Z               0.2390  0.2382  0.1618  0.8737     190    1026
 mean            0.2388  0.2567  0.1648  0.4034
 Inference speed incl. post-process: 166.7 img/s
 Eval curve   : epoch 15  ap50=0.2388
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 16/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.247 | 21.8 it/s | left 01:29 | total left 23:27
 IMAGE centernet_ssl_vicreg_e200 | epoch 16/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.244 | 22.0 it/s | left 01:23 | total left 23:04
@@ -560,7 +560,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 16/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 16/30 | ████████████████████████ 2048/2048 100% | loss 1.219 | 22.4 it/s | left 00:00 | total left 21:21
 Epoch 16 done  loss=1.2192  time=91.6s  conf_obj=0.3570  conf_noobj=0.0031  cls_acc=36.9601
 Elapsed 0.42 h  |  ETA for remaining 14 epoch(s): 0.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 17/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.193 | 21.8 it/s | left 01:29 | total left 21:49
 IMAGE centernet_ssl_vicreg_e200 | epoch 17/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.161 | 22.1 it/s | left 01:23 | total left 21:27
@@ -585,7 +585,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 17/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 17/30 | ████████████████████████ 2048/2048 100% | loss 1.146 | 22.4 it/s | left 00:00 | total left 19:50
 Epoch 17 done  loss=1.1458  time=91.6s  conf_obj=0.3758  conf_noobj=0.0029  cls_acc=41.3383
 Elapsed 0.45 h  |  ETA for remaining 13 epoch(s): 0.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 18/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.131 | 21.8 it/s | left 01:29 | total left 20:19
 IMAGE centernet_ssl_vicreg_e200 | epoch 18/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.117 | 22.0 it/s | left 01:23 | total left 20:00
@@ -610,7 +610,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 18/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 18/30 | ████████████████████████ 2048/2048 100% | loss 1.099 | 22.4 it/s | left 00:00 | total left 18:18
 Epoch 18 done  loss=1.0992  time=91.6s  conf_obj=0.3901  conf_noobj=0.0027  cls_acc=46.0328
 Elapsed 0.47 h  |  ETA for remaining 12 epoch(s): 0.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 19/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.071 | 21.8 it/s | left 01:29 | total left 18:43
 IMAGE centernet_ssl_vicreg_e200 | epoch 19/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.052 | 22.1 it/s | left 01:23 | total left 18:23
@@ -635,7 +635,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 19/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 19/30 | ████████████████████████ 2048/2048 100% | loss 1.031 | 22.4 it/s | left 00:00 | total left 16:47
 Epoch 19 done  loss=1.0309  time=91.6s  conf_obj=0.4087  conf_noobj=0.0026  cls_acc=50.9677
 Elapsed 0.50 h  |  ETA for remaining 11 epoch(s): 0.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 20/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.022 | 21.8 it/s | left 01:29 | total left 17:07
 IMAGE centernet_ssl_vicreg_e200 | epoch 20/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.007 | 22.1 it/s | left 01:23 | total left 16:49
@@ -660,7 +660,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 20/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 20/30 | ████████████████████████ 2048/2048 100% | loss 0.989 | 22.4 it/s | left 00:00 | total left 15:15
 Epoch 20 done  loss=0.9895  time=91.6s  conf_obj=0.4253  conf_noobj=0.0026  cls_acc=54.8298
 Elapsed 0.52 h  |  ETA for remaining 10 epoch(s): 0.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_vicreg_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.7 it/s | left 00:05
 IMAGE centernet_ssl_vicreg_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -710,7 +710,7 @@ Z               0.5673  0.5625  0.3942  0.6474     190     312
 mean            0.5136  0.5088  0.3103  0.6488
 Inference speed incl. post-process: 167.0 img/s
 Eval curve   : epoch 20  ap50=0.5136
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 21/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.942 | 21.8 it/s | left 01:29 | total left 15:36
 IMAGE centernet_ssl_vicreg_e200 | epoch 21/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.937 | 22.1 it/s | left 01:23 | total left 15:18
@@ -735,7 +735,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 21/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 21/30 | ████████████████████████ 2048/2048 100% | loss 0.933 | 22.3 it/s | left 00:00 | total left 13:45
 Epoch 21 done  loss=0.9331  time=91.7s  conf_obj=0.4436  conf_noobj=0.0025  cls_acc=59.4251
 Elapsed 0.55 h  |  ETA for remaining 9 epoch(s): 0.24 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 22/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.913 | 21.9 it/s | left 01:29 | total left 13:57
 IMAGE centernet_ssl_vicreg_e200 | epoch 22/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.906 | 22.1 it/s | left 01:23 | total left 13:43
@@ -760,7 +760,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 22/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 22/30 | ████████████████████████ 2048/2048 100% | loss 0.900 | 22.4 it/s | left 00:00 | total left 12:11
 Epoch 22 done  loss=0.8998  time=91.5s  conf_obj=0.4569  conf_noobj=0.0024  cls_acc=62.4045
 Elapsed 0.58 h  |  ETA for remaining 8 epoch(s): 0.21 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 23/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.864 | 21.8 it/s | left 01:29 | total left 12:26
 IMAGE centernet_ssl_vicreg_e200 | epoch 23/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.859 | 22.1 it/s | left 01:23 | total left 12:12
@@ -785,7 +785,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 23/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 23/30 | ████████████████████████ 2048/2048 100% | loss 0.872 | 22.4 it/s | left 00:00 | total left 10:40
 Epoch 23 done  loss=0.8724  time=91.5s  conf_obj=0.4694  conf_noobj=0.0025  cls_acc=64.7812
 Elapsed 0.61 h  |  ETA for remaining 7 epoch(s): 0.18 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 24/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.816 | 21.8 it/s | left 01:29 | total left 10:53
 IMAGE centernet_ssl_vicreg_e200 | epoch 24/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.820 | 22.1 it/s | left 01:23 | total left 10:39
@@ -810,7 +810,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 24/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 24/30 | ████████████████████████ 2048/2048 100% | loss 0.828 | 22.4 it/s | left 00:00 | total left 09:09
 Epoch 24 done  loss=0.8283  time=91.6s  conf_obj=0.4867  conf_noobj=0.0024  cls_acc=68.1827
 Elapsed 0.63 h  |  ETA for remaining 6 epoch(s): 0.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 25/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.773 | 21.8 it/s | left 01:29 | total left 09:18
 IMAGE centernet_ssl_vicreg_e200 | epoch 25/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.792 | 22.1 it/s | left 01:23 | total left 09:06
@@ -835,7 +835,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 25/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 25/30 | ████████████████████████ 2048/2048 100% | loss 0.808 | 22.4 it/s | left 00:00 | total left 07:38
 Epoch 25 done  loss=0.8079  time=91.6s  conf_obj=0.4968  conf_noobj=0.0024  cls_acc=69.6781
 Elapsed 0.66 h  |  ETA for remaining 5 epoch(s): 0.13 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_vicreg_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.7 it/s | left 00:05
 IMAGE centernet_ssl_vicreg_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -885,7 +885,7 @@ Z               0.8984  0.8728  0.1765  0.9421     190    1014
 mean            0.6730  0.6576  0.3140  0.7642
 Inference speed incl. post-process: 167.1 img/s
 Eval curve   : epoch 25  ap50=0.6730
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 26/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.814 | 21.8 it/s | left 01:29 | total left 07:45
 IMAGE centernet_ssl_vicreg_e200 | epoch 26/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.782 | 22.1 it/s | left 01:23 | total left 07:34
@@ -910,7 +910,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 26/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 26/30 | ████████████████████████ 2048/2048 100% | loss 0.775 | 22.3 it/s | left 00:00 | total left 06:06
 Epoch 26 done  loss=0.7753  time=91.7s  conf_obj=0.5104  conf_noobj=0.0025  cls_acc=72.1356
 Elapsed 0.69 h  |  ETA for remaining 4 epoch(s): 0.11 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 27/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.768 | 21.8 it/s | left 01:29 | total left 06:11
 IMAGE centernet_ssl_vicreg_e200 | epoch 27/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.773 | 22.0 it/s | left 01:23 | total left 06:02
@@ -935,7 +935,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 27/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 27/30 | ████████████████████████ 2048/2048 100% | loss 0.746 | 22.3 it/s | left 00:00 | total left 04:34
 Epoch 27 done  loss=0.7461  time=91.7s  conf_obj=0.5235  conf_noobj=0.0024  cls_acc=73.8083
 Elapsed 0.71 h  |  ETA for remaining 3 epoch(s): 0.08 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 28/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.769 | 21.9 it/s | left 01:29 | total left 04:36
 IMAGE centernet_ssl_vicreg_e200 | epoch 28/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.750 | 22.1 it/s | left 01:23 | total left 04:28
@@ -960,7 +960,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 28/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 28/30 | ████████████████████████ 2048/2048 100% | loss 0.718 | 22.4 it/s | left 00:00 | total left 03:03
 Epoch 28 done  loss=0.7179  time=91.6s  conf_obj=0.5356  conf_noobj=0.0024  cls_acc=75.6492
 Elapsed 0.74 h  |  ETA for remaining 2 epoch(s): 0.05 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 29/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.697 | 21.8 it/s | left 01:29 | total left 03:03
 IMAGE centernet_ssl_vicreg_e200 | epoch 29/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.685 | 22.1 it/s | left 01:23 | total left 02:56
@@ -985,7 +985,7 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 29/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 29/30 | ████████████████████████ 2048/2048 100% | loss 0.688 | 22.4 it/s | left 00:00 | total left 01:31
 Epoch 29 done  loss=0.6875  time=91.6s  conf_obj=0.5498  conf_noobj=0.0024  cls_acc=77.0501
 Elapsed 0.76 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 IMAGE centernet_ssl_vicreg_e200 | epoch 30/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.654 | 21.8 it/s | left 01:29
 IMAGE centernet_ssl_vicreg_e200 | epoch 30/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.657 | 22.1 it/s | left 01:23
@@ -1010,12 +1010,12 @@ IMAGE centernet_ssl_vicreg_e200 | epoch 30/30 | ██████████�
 IMAGE centernet_ssl_vicreg_e200 | epoch 30/30 | ████████████████████████ 2048/2048 100% | loss 0.661 | 22.3 it/s | left 00:00
 Epoch 30 done  loss=0.6610  time=91.7s  conf_obj=0.5625  conf_noobj=0.0022  cls_acc=78.3344
 Elapsed 0.79 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_last.pth
 
 Training time: 47.3 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_e030.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/checkpoints/image_centernet_ssl_vicreg_e200_fl36_e030.pth
 ================================================================
  IMAGE centernet_ssl_vicreg_e200  |  test evaluation after training
 ================================================================
@@ -1066,4 +1066,4 @@ Y               0.8506  0.8003  0.4199  0.8737     198     412
 Z               0.9625  0.8965  0.2132  0.9842     190     877
 mean            0.7703  0.7497  0.3785  0.8312
 Inference speed incl. post-process: 164.2 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/test_after_train_20261109_015435.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_vicreg_e200/eval/test_after_train_20261109_015435.json
